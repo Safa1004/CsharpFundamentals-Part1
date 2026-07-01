@@ -355,7 +355,7 @@ class Program
              
      }*/
      ////////////////////////////////////////////////////////
-     //TASK 13 ( Triangle Type Classifier)
+     /*//TASK 13 ( Triangle Type Classifier)
      Console.WriteLine("Triangle Type Classifier)");
      // Ask user for the three sides
      Console.Write("Enter side A: ");
@@ -388,7 +388,67 @@ class Program
      else
      {
          Console.WriteLine("These sides do not form a valid triangle.");
+     }*/
+     ////////////////////////////////////////////////////////
+     //TASK 14 (Online Store Checkout)
+     Console.WriteLine("Online Store Checkout");
+     // Ask user for product code
+     Console.Write("Enter product code (1 = Headphones, 2 = Keyboard, 3 = Mouse): ");
+     int product_code = int.Parse(Console.ReadLine());
+     double unit_price;
+     string product_name;
+     switch (product_code)
+     {
+         case 1:
+             product_name = "Headphones";
+             unit_price = 8.500;
+             break;
+         case 2:
+             product_name = "Keyboard";
+             unit_price = 12.000;
+             break;
+         case 3:
+             product_name = "Mouse";
+             unit_price = 5.000;
+             break;
+         default:
+             Console.WriteLine("Invalid product code");
+             return;
+         
      }
+     // Ask user for quantity
+     Console.Write("Enter quantity: ");
+     int quantity = int.Parse(Console.ReadLine());
+     // Ask user for coupon status
+     Console.Write("Do you have a discount coupon? (yes/no): ");
+     string coupon_response = Console.ReadLine();
+     bool has_coupon = (coupon_response == "yes");
+     // Calculate subtotal
+     double subtotal = quantity * unit_price;
+     //Apply discount if eligible
+     double discount;
+     if (has_coupon && subtotal > 20)
+     {
+         discount = subtotal * 0.10;
+     }
+     else
+     {
+         discount = 0;
+     }
+     // Amount after discount
+     double after_discount = subtotal - discount;
+     // Apply flat 5% tax on the discounted amount
+     double tax = after_discount * 0.05;
+     // Final total
+     double total= after_discount + tax;
+     // Print results
+     Console.WriteLine($"Product: {product_name} ");
+     Console.WriteLine($"Subtotal: {subtotal} OMR ");
+     Console.WriteLine($"Discount: {discount} OMR");
+     Console.WriteLine($"Tax: {tax} OMR ");
+     Console.WriteLine($"Total: {total} OMR");
+     
+     
      
      
 
