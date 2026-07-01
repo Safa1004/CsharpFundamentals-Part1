@@ -122,7 +122,7 @@ class Program
       } */
       ////////////////////////////////////////////////////////
       
-      /* //TASK 7 
+      /* //TASK 7 (Movie Ticket Pricing)
       // ask for age 
       Console.Write("Enter your age: ");
       int age = int.Parse(Console.ReadLine());
@@ -144,7 +144,7 @@ class Program
       } */
       
       ////////////////////////////////////////////////////////
-      // Task 8 
+      /* // Task 8 (Restaurant Bill with Membership Discount)
       // ask for bill amount 
       Console.Write("Enter your total bill amount (OMR): ");
       double bill = double.Parse(Console.ReadLine());
@@ -167,7 +167,43 @@ class Program
           Console.WriteLine("Dsicount: 0 OMR");
           Console.WriteLine($"Final amount to pay : {bill} OMR");
           
+      }*/
+      ////////////////////////////////////////////////////////
+      //TASK 9 (Day Name Finder)
+      Console.WriteLine("Find which day of the week");
+      Console.WriteLine("Enter a number from 1 to 7: ");
+      int day_number = int.Parse(Console.ReadLine());
+      switch (day_number)
+      {
+          case 1:
+              Console.WriteLine("Sunday");
+              break;
+          case 2:
+              Console.WriteLine("Monday");
+              break;
+          case 3:
+              Console.WriteLine("Tuesday");
+              break;
+          case 4:
+              Console.WriteLine("Wednesday");
+              break;
+          case 5:
+              Console.WriteLine("Thursday");
+              break;
+          case 6:
+              Console.WriteLine("Friday");
+              break;
+          case 7:
+              Console.WriteLine("Saturday");
+              break;
+          default:
+              Console.WriteLine("nvalid day number");
+              break;
+                    
+              
       }
+      
+      
 
 
 
