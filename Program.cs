@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-       /* //TASK 1
+       /* //TASK 1 (Personal Info Card)
         // Declaring variables with 4 different data types
         string name = "Safa";
         int age = 21;
@@ -18,7 +18,7 @@ class Program
         */
        ////////////////////////////////////////////////////////
        
-       /* //TASK 2
+       /* //TASK 2 (Rectangle Calculator)
        // Ask user for length
        Console.Write("Enter the length of the regtangle: ");
        double length = double.Parse(Console.ReadLine());
@@ -34,7 +34,7 @@ class Program
        Console.WriteLine($"Perimeter: {perimeter}"); */
        ////////////////////////////////////////////////////////
        
-       //TASK 3 
+       /* //TASK 3  (Even or Odd Checker)
        // ask the user for a whole number 
        Console.Write("Enter a whole number: ");
        int number = int.Parse(Console.ReadLine());
@@ -46,7 +46,28 @@ class Program
        else
        {
            Console.Write($"{number} is odd");
+       } */
+       ////////////////////////////////////////////////////////
+       
+       //TASK 4 (Voting Eligibility)
+       // ask for age
+       Console.Write("Enter your age: ");
+       int age = int.Parse(Console.ReadLine());
+       //ask for ID status
+       Console.Write("Do you hold a valid national ID? (yes/no):");
+       string nationalID = Console.ReadLine();
+       //covert yes/no answer into a bool
+       bool is_valid_id = (nationalID == "yes");
+       // checking if eligiable
+       if (age >= 18 && is_valid_id)
+       {
+           Console.WriteLine("You are eligible to vote");
        }
+       else
+       {
+           Console.WriteLine("You are not eligible to vote");
+       }
+
 
 
 
