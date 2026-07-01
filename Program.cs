@@ -281,7 +281,7 @@ class Program
           }
       }*/
      ////////////////////////////////////////////////////////
-     //TASK 12 ( Shipping Cost Calculator)
+     /* //TASK 12 ( Shipping Cost Calculator)
      Console.WriteLine("Shipping Cost Calculator)");
      // Ask user for region code
      Console.Write("Enter region code (A = local, B = national, C = international): ");
@@ -351,9 +351,46 @@ class Program
              Console.WriteLine("Invalid region");
              break;
              
+  
              
-             
+     }*/
+     ////////////////////////////////////////////////////////
+     //TASK 13 ( Triangle Type Classifier)
+     Console.WriteLine("Triangle Type Classifier)");
+     // Ask user for the three sides
+     Console.Write("Enter side A: ");
+     double A = double.Parse(Console.ReadLine());
+     Console.Write("Enter side B: ");
+     double B = double.Parse(Console.ReadLine());
+     Console.Write("Enter side C: ");
+     double C = double.Parse(Console.ReadLine());
+     // Check validity: sum of any two sides must be greater than the third
+     if (A + B > C && A + C > B && B + C > A)
+     {
+         Console.WriteLine("This is a valid triangle.");
+         if (A == B && B == C)
+         {
+             Console.WriteLine("Type: Equilateral");
+         }
+         else
+         {
+             if (A == B || B == C || A == C)
+             {
+                 Console.WriteLine("Type: Isosceles");
+             }
+             else
+             {
+                 Console.WriteLine("Type: Scalene");
+             }
+         }
+
      }
+     else
+     {
+         Console.WriteLine("These sides do not form a valid triangle.");
+     }
+     
+     
 
 
       
