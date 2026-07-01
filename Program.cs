@@ -49,7 +49,7 @@ class Program
        } */
        ////////////////////////////////////////////////////////
        
-       //TASK 4 (Voting Eligibility)
+       /* //TASK 4 (Voting Eligibility)
        // ask for age
        Console.Write("Enter your age: ");
        int age = int.Parse(Console.ReadLine());
@@ -66,7 +66,38 @@ class Program
        else
        {
            Console.WriteLine("You are not eligible to vote");
+       }*/
+       
+       // TASK 5 (Grade Letter Lookup)
+       // ask for a grade 
+       Console.Write("Enter your grade (A, B, C, D, F): ");
+       char grade = char.Parse(Console.ReadLine());
+       //applying switch statment 
+       switch (grade)
+       {
+           case 'A':
+               Console.WriteLine("Excellent");
+               break;
+           case 'B':
+               Console.WriteLine("Very Good");
+               break;
+           case 'C':
+               Console.WriteLine("Good");
+               break;
+           case 'D':    
+               Console.WriteLine("Pass");
+               break;
+           case 'F':
+               Console.WriteLine("Fail");
+               break;
+           default:
+               Console.WriteLine("Not a valid grade");
+               break;
+                
        }
+       
+
+
 
 
 
