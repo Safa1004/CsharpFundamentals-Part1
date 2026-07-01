@@ -245,7 +245,7 @@ class Program
               
       }*/
       ////////////////////////////////////////////////////////
-      //Task 11 (Loan Eligibility System)
+     /* //Task 11 (Loan Eligibility System)
       // Ask user for age
       Console.Write("Enter your age: ");
       int age = int.Parse(Console.ReadLine());
@@ -279,7 +279,81 @@ class Program
           {
               Console.WriteLine("Reason: Has an existing loan.");
           }
-      }
+      }*/
+     ////////////////////////////////////////////////////////
+     //TASK 12 ( Shipping Cost Calculator)
+     Console.WriteLine("Shipping Cost Calculator)");
+     // Ask user for region code
+     Console.Write("Enter region code (A = local, B = national, C = international): ");
+     char region = char.Parse(Console.ReadLine());
+     // Ask user for package weight
+     Console.Write("Enter package weight (kg): ");
+     double weight = double.Parse(Console.ReadLine());
+     double base_cost;
+     double extra_charge;
+     switch (region)
+     {
+         case 'A':
+             base_cost = 1.000;
+             if (weight > 10)
+             {
+                 extra_charge = 5.000;
+             }
+             else if (weight > 5)
+             {
+                 extra_charge = 2.000;
+             }
+             else
+             {
+                 extra_charge = 0.000;
+             }
+             Console.WriteLine($"base cost: {base_cost} OMR");
+             Console.WriteLine($"extra charge: {extra_charge} OMR");
+             Console.WriteLine($"total shipping cost: {base_cost + extra_charge} OMR");
+             break;
+         case 'B':
+             base_cost = 3.000;
+             if (weight > 10)
+             {
+                 extra_charge = 5.000;
+             }
+             else if (weight > 5)
+             {
+                 extra_charge = 2.000;
+             }
+             else
+             {
+                 extra_charge = 0.000;
+             }
+             Console.WriteLine($"base cost: {base_cost} OMR");
+             Console.WriteLine($"extra charge: {extra_charge} OMR");
+             Console.WriteLine($"total shipping cost: {base_cost + extra_charge} OMR");
+             break;
+         case 'C':
+             base_cost = 7.000;
+             if (weight > 10)
+             {
+                 extra_charge = 5.000;
+             }
+             else if (weight > 5)
+             {
+                 extra_charge = 2.000;
+             }
+             else
+             {
+                 extra_charge = 0.000;
+             }
+             Console.WriteLine($"base cost: {base_cost} OMR");
+             Console.WriteLine($"extra charge: {extra_charge} OMR");
+             Console.WriteLine($"total shipping cost: {base_cost + extra_charge} OMR");
+             break;
+         default:
+             Console.WriteLine("Invalid region");
+             break;
+             
+             
+             
+     }
 
 
       
