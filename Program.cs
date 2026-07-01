@@ -121,7 +121,8 @@ class Program
           
       } */
       ////////////////////////////////////////////////////////
-      //TASK 7 
+      
+      /* //TASK 7 
       // ask for age 
       Console.Write("Enter your age: ");
       int age = int.Parse(Console.ReadLine());
@@ -140,8 +141,34 @@ class Program
       {
           Console.WriteLine("Category: Senior"); 
           Console.WriteLine("Ticket Price: 3.000  OMR");
-      }
+      } */
       
+      ////////////////////////////////////////////////////////
+      // Task 8 
+      // ask for bill amount 
+      Console.Write("Enter your total bill amount (OMR): ");
+      double bill = double.Parse(Console.ReadLine());
+      // ask for loyalty membership
+      Console.Write("Are you a loyal member? (yes/no): ");
+      string membership_response = Console.ReadLine();
+      bool membership_status = (membership_response == "yes");
+
+      if (bill > 20 && membership_status)
+      {
+          double discount = bill * 0.15;
+          double final_amount = bill -  discount;
+          Console.WriteLine($"Origanl Bill: {bill} OMR");
+          Console.WriteLine($"Dsicount : {discount} OMR");
+          Console.WriteLine($"Final amount to pay : {final_amount} OMR");
+      }
+      else
+      {
+          Console.WriteLine($"Origanl Bill: {bill} OMR");
+          Console.WriteLine("Dsicount: 0 OMR");
+          Console.WriteLine($"Final amount to pay : {bill} OMR");
+          
+      }
+
 
 
 
