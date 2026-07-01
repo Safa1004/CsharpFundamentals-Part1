@@ -18,7 +18,7 @@ class Program
         */
        ////////////////////////////////////////////////////////
        
-       //TASK 2
+       /* //TASK 2
        // Ask user for length
        Console.Write("Enter the length of the regtangle: ");
        double length = double.Parse(Console.ReadLine());
@@ -31,9 +31,24 @@ class Program
        
        // printing the output
        Console.WriteLine($"Area: {area}");
-       Console.WriteLine($"Perimeter: {perimeter}");
+       Console.WriteLine($"Perimeter: {perimeter}"); */
+       ////////////////////////////////////////////////////////
        
-       
+       //TASK 3 
+       // ask the user for a whole number 
+       Console.Write("Enter a whole number: ");
+       int number = int.Parse(Console.ReadLine());
+       if (number % 2 == 0)
+       {
+           Console.Write($"{number} is even");
+           
+       }
+       else
+       {
+           Console.Write($"{number} is odd");
+       }
+
+
 
 
     }
