@@ -169,7 +169,7 @@ class Program
           
       }*/
       ////////////////////////////////////////////////////////
-      //TASK 9 (Day Name Finder)
+      /* //TASK 9 (Day Name Finder)
       Console.WriteLine("Find which day of the week");
       Console.WriteLine("Enter a number from 1 to 7: ");
       int day_number = int.Parse(Console.ReadLine());
@@ -201,7 +201,51 @@ class Program
               break;
                     
               
+      }*/
+      ////////////////////////////////////////////////////////
+      // TASK 10 ( Mini Calculator)
+      Console.WriteLine("Mini Calculator");
+      // Ask user for first number
+      Console.Write("Enter the first number: ");
+      double num1 = double.Parse(Console.ReadLine());
+      // Ask user for operator
+      Console.Write("Enter an operator (+, -, *, /, %): ");
+      char op = char.Parse(Console.ReadLine());
+      // Ask user for second number
+      Console.Write("Enter the second number: ");
+      double num2 = double.Parse(Console.ReadLine());
+      // Perform operation based on operator
+      switch (op)
+      {
+          case '+' :
+              Console.WriteLine("Result: " + (num1 + num2));
+              break;
+          case '-' :
+              Console.WriteLine("Result: " + (num1 - num2));
+              break;
+          case '*' :
+              Console.WriteLine("Result: " + (num1 * num2));
+              break;
+          case '/' :
+              Console.WriteLine("Result: " + (num1 / num2));
+              break;
+          case '%' :
+              if (num2 == 0)
+              {
+                  Console.WriteLine("Cannot divide by zero");
+              }
+              else
+              {
+                  Console.WriteLine("Result: " + (num1 % num2));
+              }
+              break;
+          default:
+              Console.WriteLine("Invalid operator");
+              break;
+              
       }
+      
+      
       
       
 
