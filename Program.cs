@@ -99,7 +99,7 @@ class Program
        } */
       
       ////////////////////////////////////////////////////////
-      // Task 6 (Temperature Converter)
+      /* // Task 6 (Temperature Converter)
       // Ask user for Celsius temperature
       Console.Write("Enter temperature in Celsius: ");
       double temp_in_cel = double.Parse(Console.ReadLine());
@@ -119,6 +119,27 @@ class Program
       {
           Console.WriteLine($"{temp_in_cel} is hot");
           
+      } */
+      ////////////////////////////////////////////////////////
+      //TASK 7 
+      // ask for age 
+      Console.Write("Enter your age: ");
+      int age = int.Parse(Console.ReadLine());
+      // Determine category and price
+      if (age <= 12)
+      {
+          Console.WriteLine("Category: Child");
+          Console.WriteLine("Ticket Price: 2.000 OMR"); 
+      }
+      else if (age <= 59)
+      {
+          Console.WriteLine("Category: Adult");
+          Console.WriteLine("Ticket Price: 5.000  OMR");
+      }
+      else
+      {
+          Console.WriteLine("Category: Senior"); 
+          Console.WriteLine("Ticket Price: 3.000  OMR");
       }
       
 
