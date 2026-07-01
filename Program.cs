@@ -203,7 +203,7 @@ class Program
               
       }*/
       ////////////////////////////////////////////////////////
-      // TASK 10 ( Mini Calculator)
+      /*// TASK 10 ( Mini Calculator)
       Console.WriteLine("Mini Calculator");
       // Ask user for first number
       Console.Write("Enter the first number: ");
@@ -243,7 +243,45 @@ class Program
               Console.WriteLine("Invalid operator");
               break;
               
+      }*/
+      ////////////////////////////////////////////////////////
+      //Task 11 (Loan Eligibility System)
+      // Ask user for age
+      Console.Write("Enter your age: ");
+      int age = int.Parse(Console.ReadLine());
+      // Ask user for monthly income
+      Console.Write("Enter your monthly income (OMR): ");
+      double monthly_income = double.Parse(Console.ReadLine());
+      // Ask user for existing loan status
+      Console.Write("Do you have an existing loan? (yes/no): ");
+      string loan_response = Console.ReadLine();
+      // Convert yes/no into bool
+      bool has_existing_loan =( loan_response == "yes");
+      // Check overall eligibility using && and !
+      if (age >= 21 && age <= 60 && monthly_income >= 400 && !has_existing_loan)
+      {
+          Console.WriteLine("You are eligible for the loan.");
+          
       }
+      else
+      {
+          Console.WriteLine("You are not eligible for the loan.");
+          // Determine the specific reason
+          if (age < 21 || age > 60)
+          {
+              Console.WriteLine("Reason: Age out of range.");
+          }
+          else if (monthly_income < 400)
+          {
+              Console.WriteLine("Reason: Income too low.");
+          }
+          else if (has_existing_loan)
+          {
+              Console.WriteLine("Reason: Has an existing loan.");
+          }
+      }
+
+
       
       
       
