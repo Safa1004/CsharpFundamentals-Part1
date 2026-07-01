@@ -390,7 +390,7 @@ class Program
          Console.WriteLine("These sides do not form a valid triangle.");
      }*/
      ////////////////////////////////////////////////////////
-     //TASK 14 (Online Store Checkout)
+     /*//TASK 14 (Online Store Checkout)
      Console.WriteLine("Online Store Checkout");
      // Ask user for product code
      Console.Write("Enter product code (1 = Headphones, 2 = Keyboard, 3 = Mouse): ");
@@ -446,7 +446,59 @@ class Program
      Console.WriteLine($"Subtotal: {subtotal} OMR ");
      Console.WriteLine($"Discount: {discount} OMR");
      Console.WriteLine($"Tax: {tax} OMR ");
-     Console.WriteLine($"Total: {total} OMR");
+     Console.WriteLine($"Total: {total} OMR"); */
+     ////////////////////////////////////////////////////////
+     /*// TASK 15 (University Admission Decision) 
+     Console.WriteLine("University Admission Decision Tool");
+     // Ask user for program type
+     Console.Write("Enter program type (S = Science, A = Arts): ");
+     char program_type = char.Parse(Console.ReadLine());
+     // Ask user for GPA
+     Console.Write("Enter GPA (out of 4.0): ");
+     double gpa = double.Parse(Console.ReadLine());
+     // Ask user for exam score
+     Console.Write("Enter entrance exam score (out of 100): ");
+     double exam_score = double.Parse(Console.ReadLine());
+     // Ask user for extracurricular achievement
+     Console.Write("Do you have an extracurricular achievement? (yes/no): ");
+     string extra_response = Console.ReadLine();
+     bool has_extracurricular = (extra_response == "yes");
+     string program_name;
+     bool meets_requirements;
+     // Determine requirements based on program type
+     switch (program_type)
+     {
+         case 'S':
+             program_name = "Science";
+             meets_requirements = (gpa >= 3.0 && exam_score >= 75);
+             break;
+         case 'A':
+             program_name = "Arts";
+             meets_requirements = (gpa >= 2.5 && exam_score >= 60);
+             break;
+         default:
+             Console.WriteLine("Invalid program type");
+             return;
+             
+         
+     }
+     // Decide final admission result
+     if (meets_requirements)
+     {
+         Console.WriteLine("Result: Admitted");
+     }
+     else
+     {
+         if (has_extracurricular)
+         {
+             Console.WriteLine("Result: Conditionally Admitted");
+         }
+         else
+         {
+             Console.WriteLine("Result: Not Admitted");
+         }
+     }
+     Console.WriteLine($"Program:{program_name}");*/
      
      
      
