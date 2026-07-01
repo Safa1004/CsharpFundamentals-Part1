@@ -67,8 +67,10 @@ class Program
        {
            Console.WriteLine("You are not eligible to vote");
        }*/
+      
+       ////////////////////////////////////////////////////////
        
-       // TASK 5 (Grade Letter Lookup)
+      /* // TASK 5 (Grade Letter Lookup)
        // ask for a grade 
        Console.Write("Enter your grade (A, B, C, D, F): ");
        char grade = char.Parse(Console.ReadLine());
@@ -94,8 +96,31 @@ class Program
                Console.WriteLine("Not a valid grade");
                break;
                 
-       }
-       
+       } */
+      
+      ////////////////////////////////////////////////////////
+      // Task 6 (Temperature Converter)
+      // Ask user for Celsius temperature
+      Console.Write("Enter temperature in Celsius: ");
+      double temp_in_cel = double.Parse(Console.ReadLine());
+      //convert to fahrenheit
+      double fahrenheit = (temp_in_cel * 9 / 5 )+ 32;
+      Console.WriteLine($"Fahrenheit : {fahrenheit}");
+      // Classify weather based on Celsius value
+      if (temp_in_cel < 10)
+      {
+          Console.WriteLine($"{temp_in_cel} is cold");
+      }
+      else if  ( temp_in_cel <= 30)
+          {
+          Console.WriteLine($"{temp_in_cel} is mild");
+          }
+      else 
+      {
+          Console.WriteLine($"{temp_in_cel} is hot");
+          
+      }
+      
 
 
 
